@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeFlow - Global Blood Donation Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="container nav-content">
+            <a href="index.html" class="nav-brand">
+                <i class="ph-fill ph-drop"></i>
+                <span>LifeFlow</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="search.html">Find Donor</a></li>
+                <li><a href="emergency.html">Emergency Board</a> <span class="badge badge-urgent">Live</span></li>
+                <li><a href="organizations.html">Organizations</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Join Now</a>
+                <!-- Language Selector -->
+                <button class="btn btn-outline" style="padding: 8px 12px;">
+                    <i class="ph ph-globe"></i> EN
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-tagline">
+                    <i class="ph-fill ph-handshake"></i> SDG-17: Partnerships for the Goals
+                </div>
+                <h1 class="hero-title">Solidarity in <br><span class="text-gradient">Every Drop</span></h1>
+                <p class="hero-subtitle">
+                    Connect instantly with donors, hospitals, and NGOs. A transparent, verified platform saving lives through community collaboration.
+                </p>
+                <div class="hero-actions">
+                    <a href="search.html" class="btn btn-primary" style="padding: 15px 35px; font-size: 1.1rem;">
+                        <i class="ph ph-magnifying-glass"></i> Find a Donor
+                    </a>
+                    <a href="organizations.html" class="btn btn-secondary" style="padding: 15px 35px; font-size: 1.1rem;">
+                        <i class="ph ph-buildings"></i> Partner with Us
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <h3>12k+</h3>
+                        <p>Active Donors</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>850</h3>
+                        <p>Partner NGOs</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>1.5k</h3>
+                        <p>Hospitals Connected</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>5k+</h3>
+                        <p>Lives Impacted</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trust & Partners Section -->
+        <section class="partners-section">
+            <div class="container">
+                <p style="text-align: center; color: var(--text-muted); margin-bottom: 30px; text-transform: uppercase; letter-spacing: 1px; font-size: 0.8rem;">Trusted by Global Health Organizations</p>
+                <div class="partner-grid">
+                    <div class="partner-logo"><i class="ph ph-first-aid-kit"></i> RedCross Global</div>
+                    <div class="partner-logo"><i class="ph ph-heartbeat"></i> HealthFirst</div>
+                    <div class="partner-logo"><i class="ph ph-globe-hemisphere-west"></i> UNOPS Help</div>
+                    <div class="partner-logo"><i class="ph ph-shield-check"></i> MediTrust</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works / Value Prop -->
+        <section style="padding: 100px 0;">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;">
+                    <div class="content-side">
+                        <span class="badge badge-verified" style="margin-bottom: 15px; display: inline-block;">Real-time Verification</span>
+                        <h2 style="font-size: 2.5rem; margin-bottom: 20px;">Built on Trust & Transparency</h2>
+                        <p style="color: var(--text-muted); line-height: 1.6; margin-bottom: 30px;">
+                            Our platform utilizes AI-powered verification to ensure every donor is legitimate. We partner with NGOs to verify requests, eliminating fraud and ensuring blood reaches those in critical need.
+                        </p>
+                        <ul style="display: flex; flex-direction: column; gap: 15px;">
+                            <li style="display: flex; gap: 10px; align-items: center;">
+                                <i class="ph-fill ph-check-circle text-green" style="font-size: 1.2rem;"></i>
+                                Verified Donor Profiles
+                            </li>
+                            <li style="display: flex; gap: 10px; align-items: center;">
+                                <i class="ph-fill ph-check-circle text-green" style="font-size: 1.2rem;"></i>
+                                Direct Hospital Communication
+                            </li>
+                            <li style="display: flex; gap: 10px; align-items: center;">
+                                <i class="ph-fill ph-check-circle text-green" style="font-size: 1.2rem;"></i>
+                                Privacy-First Data Protection
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="visual-side" style="background: var(--bg-card); padding: 40px; border-radius: 24px; border: 1px solid var(--glass-border); position: relative;">
+                        <!-- Abstract UI Representation -->
+                        <div style="position: absolute; top: -20px; right: -20px; background: var(--secondary); padding: 20px; border-radius: 16px; box-shadow: var(--shadow-lg);">
+                            <i class="ph-fill ph-shield-check" style="color: white; font-size: 2rem;"></i>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 15px; margin-bottom: 20px;">
+                            <div style="width: 50px; height: 50px; background: #334155; border-radius: 50%;"></div>
+                            <div>
+                                <div style="height: 10px; width: 120px; background: #475569; border-radius: 5px; margin-bottom: 8px;"></div>
+                                <div style="height: 8px; width: 80px; background: #334155; border-radius: 5px;"></div>
+                            </div>
+                        </div>
+                        <div style="height: 10px; width: 100%; background: #334155; border-radius: 5px; margin-bottom: 15px;"></div>
+                        <div style="height: 10px; width: 80%; background: #334155; border-radius: 5px; margin-bottom: 15px;"></div>
+                        <div style="height: 10px; width: 90%; background: #334155; border-radius: 5px;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-brand">
+                        <i class="ph-fill ph-drop" style="color: var(--primary);"></i>
+                        <span>LifeFlow</span>
+                    </div>
+                    <p>Connecting humanity through the gift of life. A community-driven platform aligned with UN SDG-17 Goals.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Platform</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Find Donors</a></li>
+                        <li><a href="#">Emergency Board</a></li>
+                        <li><a href="#">Impact Report</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Community</h4>
+                    <ul>
+                        <li><a href="#">Partner NGOs</a></li>
+                        <li><a href="#">Hospitals</a></li>
+                        <li><a href="#">Volunteers</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div style="text-align: center; color: var(--text-muted); padding-top: 30px; border-top: 1px solid var(--glass-border); font-size: 0.9rem;">
+                &copy; 2024 LifeFlow. Designed for social impact.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

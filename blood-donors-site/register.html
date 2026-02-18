@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - LifeFlow</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        .auth-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .auth-card {
+            background: var(--bg-card);
+            border: 1px solid var(--glass-border);
+            border-radius: 20px;
+            padding: 40px;
+            width: 100%;
+            max-width: 450px;
+            text-align: center;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        .input-group input,
+        .input-group select {
+            width: 100%;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--glass-border);
+            border-radius: 12px;
+            color: white;
+            outline: none;
+        }
+
+        .input-group select option {
+            background: var(--bg-card);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <a href="index.html"
+                style="display: inline-flex; align-items: center; gap: 8px; font-size: 1.5rem; font-weight: 700; margin-bottom: 30px; text-decoration: none; color: white;">
+                <i class="ph-fill ph-drop text-primary"></i> LifeFlow
+            </a>
+            <h2 style="margin-bottom: 10px;">Join the Community</h2>
+            <p class="text-muted" style="margin-bottom: 30px;">Register as a Donor or Organization.</p>
+
+            <form onsubmit="registerUser(event)">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                    <div class="input-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="John" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Doe" required>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Register As</label>
+                    <select>
+                        <option value="donor">Individual Donor</option>
+                        <option value="org">Organization / Hospital</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" placeholder="••••••••" required>
+                </div>
+
+                <div style="text-align: left; margin-bottom: 20px;">
+                    <label
+                        style="display: flex; gap: 8px; align-items: start; font-size: 0.85rem; color: var(--text-muted); cursor: pointer;">
+                        <input type="checkbox" style="margin-top: 2px;" required>
+                        I accept the Terms & Conditions and consent to the data privacy policy.
+                    </label>
+                </div>
+
+                <button class="btn btn-primary" style="width: 100%; justify-content: center; margin-bottom: 20px;">
+                    Create Account
+                </button>
+            </form>
+
+            <p class="text-muted" style="font-size: 0.9rem;">
+                Already have an account? <a href="login.html" class="text-blue">Sign In</a>
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
